@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuanping Zhao | Neuroscientist and genome engineer</title>
+<meta name="description" content="Chuanping Zhao is a postdoctoral associate at the University of Miami working on CRISPR/Cas9 genome editing and photoreceptor signaling, and the developer of Auto-SMART, a web application for designing CRISPR repair templates.">
+<meta name="author" content="Chuanping Zhao">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chuanping Zhao | Neuroscientist and genome engineer">
+<meta property="og:description" content="CRISPR/Cas9 genome editing, photoreceptor signaling, and the Auto-SMART design software.">
+<meta property="og:url" content="https://chuanping-zhao123.github.io/personal-website/">
+<link rel="canonical" href="https://chuanping-zhao123.github.io/personal-website/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c2a45'/%3E%3Crect x='8' y='6' width='5' height='13' rx='2.5' fill='%235aa2c8'/%3E%3Crect x='19' y='6' width='5' height='13' rx='2.5' fill='%23ff6a4d'/%3E%3Cpath d='M10.5 19v7M21.5 19v7' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
+<style>
+:root{color-scheme:light;--navy:#0c2a45;--ink:#14202b;--muted:#51606e;--line:#d6dde3;--wash:#eef3f7;--blue:#155e8b;--coral:#ff6a4d;--serif:Literata,Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:3px}
+.hero :focus-visible,.contact :focus-visible{outline-color:var(--coral)}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.4vw,4rem)}
+h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+h3,h4{font-size:1.16rem;line-height:1.35;font-weight:600}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:20}
+.skip:focus{left:16px}
+.wrap{max-width:1180px;margin-inline:auto}
+.band{padding:clamp(56px,7vw,96px) max(5vw,20px)}
+.wash{background:var(--wash)}
+.lead{color:var(--muted);max-width:64ch;margin-top:16px}
+
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:64px}
+.brand{font:600 1.12rem var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav ul{display:flex;gap:4px}
+nav li{flex:none}
+nav a{display:block;padding:12px;color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:500;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+.hero .text{padding:clamp(48px,7vw,104px) clamp(24px,4vw,64px) clamp(48px,7vw,104px) max(5vw,20px,calc((100vw - 1180px)/2))}
+.role{font-size:1.25rem;line-height:1.45;margin-top:14px;color:#ffb3a1}
+.hero .intro{margin-top:24px;max-width:56ch;color:#dbe6ef}
+.art{position:relative;min-height:240px;overflow:hidden}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:9px 20px;border-radius:6px;border:1.5px solid currentColor;font-weight:600;font-size:1rem;text-decoration:none;color:var(--navy)}
+.btn:hover{text-decoration:underline}
+.btn.main{background:var(--navy);border-color:var(--navy);color:#fff}
+.hero .btn{color:#fff}
+.hero .btn.main{background:#fff;border-color:#fff;color:var(--navy)}
+
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);margin-top:44px}
+.themes article{border-top:3px solid var(--navy);padding-top:20px}
+.themes p{margin-top:12px}
+.when{color:var(--muted);font-size:.94rem}
+.big{font:600 clamp(2.6rem,5vw,3.6rem)/1 var(--serif);color:var(--navy);margin-top:22px}
+.big+p{margin-top:8px;color:var(--muted)}
+
+.soft{background:#e3edf4}
+.soft .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
+.soft .top p+p{margin-top:14px}
+.shot{margin-top:44px}
+.shot a{display:block;border:1px solid #b9cad7;border-radius:8px;overflow:hidden;background:#fff}
+.shot img{width:100%;height:auto}
+figcaption{color:var(--muted);font-size:.92rem;margin-top:12px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:44px}
+.feats p{margin-top:6px;color:#3b4a57}
+.links{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:22px}
+.links a{padding-block:8px}
+
+.pubs li{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 32px}
+.pubs{margin-top:36px;border-bottom:1px solid var(--line)}
+.pubs .kind{color:var(--muted);font-size:.95rem}
+.pubs .by{margin-top:6px;color:#3b4a57}
+.pubs .by b{color:var(--ink);font-weight:600}
+.pubs .ref{margin-top:4px}
+
+.rows{margin-top:28px}
+.rows li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.rows p{color:#3b4a57;margin-top:4px}
+.sub{margin-top:56px;font:600 1.45rem var(--serif)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px)}
+.two .rows li{grid-template-columns:minmax(0,1fr)}
+
+.inst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px}
+.view{position:relative;height:340px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;touch-action:pan-y;cursor:grab}
+.view:active{cursor:grabbing}
+.view canvas{display:block}
+.view .msg{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:var(--muted)}
+.inst h4{margin-top:16px}
+.turns:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.turns button{font:500 .94rem var(--sans);min-height:44px;padding:6px 14px;border:1px solid #9fb2c1;border-radius:6px;background:#fff;color:var(--navy);cursor:pointer}
+.turns button:hover{background:var(--wash)}
+.inst p{color:#3b4a57;margin-top:6px}
+
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:36px}
+.skills div{border-top:1px solid var(--line);padding:20px 0}
+.skills dt{font-weight:600}
+.skills dd{color:#3b4a57;margin-top:4px}
+
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.contact a{color:#fff}
+.contact dl div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #35536d}
+.contact dt{color:#b5c8d8}
+.contact address{font-style:normal}
+.contact .intro{color:#dbe6ef;margin-top:16px;max-width:48ch}
+footer{background:#081d31;color:#b5c8d8;padding:22px max(5vw,20px);font-size:.92rem}
+
+@media(max-width:900px){
+ header{position:static}
+ header .wrap{flex-direction:column;align-items:stretch;gap:0;padding-block:14px 6px}
+ nav{margin-inline:-12px}
+ nav ul{flex-wrap:wrap;gap:0}
+ nav a{padding:10px 12px}
+ html{scroll-padding-top:0}
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .hero .text{padding:48px max(5vw,20px) 40px}
+ .art{min-height:260px}
+ .themes,.soft .top,.two,.skills,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+ body{font-size:16px}
+ .feats,.inst{grid-template-columns:minmax(0,1fr)}
+ .pubs li,.rows li{grid-template-columns:minmax(0,1fr)}
+ .view{height:280px}
+ nav ul{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.art,.inst,.hero .btns,.shot,.hint{display:none}.soft .btn{border:0;padding:0;min-height:0;background:none!important;color:#000}.soft .btn::after{content:" (" attr(href) ")";font-weight:400}h2,h3,h4{break-after:avoid}.rows li,.pubs li,.skills div,.feats div{break-inside:avoid}.hero .text,footer{padding-inline:max(5vw,20px)}.hero,.contact,footer,.soft,.wash{background:#fff;color:#000;display:block}.hero *,.contact *,footer{color:#000!important}.band{padding:16px 0}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chuanping Zhao","jobTitle":"Postdoctoral Associate","affiliation":{"@type":"CollegeOrUniversity","name":"University of Miami"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"The Scripps Research Institute"},{"@type":"CollegeOrUniversity","name":"Huazhong Agricultural University"}],"url":"https://chuanping-zhao123.github.io/personal-website/","knowsAbout":["CRISPR/Cas9 genome editing","Homology-directed repair","Photoreceptor signaling","Electroretinography"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top">Chuanping Zhao</a>
+  <nav aria-label="Main"><ul>
+   <li><a href="#research">Research</a></li>
+   <li><a href="#software">Software</a></li>
+   <li><a href="#publications">Publications</a></li>
+   <li><a href="#experience">Experience</a></li>
+   <li><a href="#skills">Skills</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+ <div class="text">
+  <h1>Chuanping Zhao</h1>
+  <p class="role">Neuroscientist and genome engineer</p>
+  <p class="intro">I developed SMART, a CRISPR/Cas9 method that extends the editing range of a guide RNA by over 200 base pairs (Nature Communications, 2025), and Auto-SMART, a web application that designs those edits. I use genome editing to study how photoreceptors signal. I am a postdoctoral associate in the Department of Physiology and Biophysics at the University of Miami, with a PhD from The Scripps Research Institute.</p>
+  <div class="btns">
+   <a class="btn main" href="#software">See Auto-SMART</a>
+   <a class="btn" href="CV_Chuanping%20Zhao.pdf">Download CV (PDF)</a>
+  </div>
+ </div>
+ <div class="art"><img src="assets/retina.svg" alt="Illustration of a retinal section: rows of blue photoreceptors with a few labeled cells in coral." width="760" height="820"></div>
+</section>
+
+<section class="band" id="research">
+ <div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">My doctoral work in the laboratory of Prof. Kirill Martemyanov addressed two questions: how to edit genes at sites without a nearby PAM, and what G protein-coupled receptors (GPCRs) do in photoreceptors.</p>
+  <div class="themes">
+   <article>
+    <h3>SMART genome editing</h3>
+    <p class="when">October 2021 to April 2025</p>
+    <p class="big">200+ bp</p>
+    <p>added to the editing range of a given guide RNA</p>
+    <p>Conventional editing needs a PAM site close to the intended change. I developed the Silently Mutate And Repair Template (SMART) method for homology-directed repair to relax that limit. Validated in vitro and in vivo, it enabled editing of previously intractable genes in the mouse retina.</p>
+    <p><a href="https://doi.org/10.1038/s41467-025-58945-6">Read the paper in Nature Communications</a></p>
+   </article>
+   <article>
+    <h3>GPCR signaling in photoreceptors</h3>
+    <p class="when">October 2021 to June 2026</p>
+    <p class="big">10 GPCRs</p>
+    <p>found to be significantly expressed in photoreceptors by RNA-seq</p>
+    <p>To define what these receptors do, I developed an in vivo CRISPR-tagging approach in the neonatal mouse retina to see where they localize, then probed their roles in photoreceptor function with physiological, pharmacological and biochemical methods.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band soft" id="software">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h2>Auto-SMART: design genome edits in your browser</h2>
+    <div class="btns">
+     <a class="btn main" href="https://auto-smart.chuanping.org/">Open Auto-SMART</a>
+     <a class="btn" href="https://doi.org/10.64898/2026.09.16.752223">Read the preprint</a>
+    </div>
+   </div>
+   <div>
+    <p>Auto-SMART is a web application that designs repair templates for CRISPR/Cas9 homology-directed repair. Search for a gene, mark the change you want, and it returns ranked guide RNAs, each with a finished template. I built it to replace a manual process that means tracking transcripts, reading frame, guide RNAs and codon usage all at once.</p>
+    <p>It needs no account or installation. It is free for non-commercial use; commercial use requires a separate license.</p>
+   </div>
+  </div>
+  <figure class="shot">
+   <a href="https://auto-smart.chuanping.org/?gene=BRCA1"><img src="assets/auto-smart-workspace.webp" width="2420" height="1504" loading="lazy" alt="The Auto-SMART workspace with the human BRCA1 gene loaded, showing the gene overview, the sequence map and the editing panel."></a>
+   <figcaption>The Auto-SMART workspace with human BRCA1 loaded. Select the image to open this gene in the app.</figcaption>
+  </figure>
+  <div class="feats">
+   <div><h3>Covers the common edits</h3><p>Insertions, deletions, point mutations and sequence replacements, in coding exons and in introns.</p></div>
+   <div><h3>Ranks the options</h3><p>Finds nearby SpCas9 guide RNAs and ranks them by predicted on-target activity and distance from the edit.</p></div>
+   <div><h3>Shows the result</h3><p>Displays the target gene, the repair template and the expected edited sequence, with a report to download.</p></div>
+   <div><h3>Works across species</h3><p>Lists 27 genome assemblies, including human, mouse, rat and zebrafish, and accepts other UCSC assemblies.</p></div>
+   <div><h3>Connects to other tools</h3><p>Hands off to Primer3 for genotyping primers and links to CRISPOR for off-target analysis.</p></div>
+   <div><h3>Data access for scripts</h3><p>A template Python script calls the gene, sequence, codon-usage and guide-scoring services, with no dependencies to install.</p></div>
+  </div>
+  <div class="links">
+   <a href="https://auto-smart.chuanping.org/docs/auto-smart-walkthrough.html">Step-by-step walk-through</a>
+   <a href="https://auto-smart.chuanping.org/demo.mp4">Video tutorial (2:17)</a>
+   <a href="https://auto-smart.chuanping.org/auto_smart_api_client.py">Python script</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="publications">
+ <div class="wrap">
+  <h2>Publications and patent application</h2>
+  <ol class="pubs">
+   <li><p class="kind">Journal article, 2025</p><div>
+    <h3><a href="https://doi.org/10.1038/s41467-025-58945-6">Efficient in vivo labeling of endogenous proteins with SMART delineates retina cellular and synaptic organization</a></h3>
+    <p class="by"><b>Zhao C</b>, Cao Y, Ibrahim N, Wang Y, Martemyanov KA</p><p class="ref">Nature Communications 16, 3768 (2025)</p></div></li>
+   <li><p class="kind">Preprint, 2026</p><div>
+    <h3><a href="https://doi.org/10.64898/2026.09.16.752223">Auto-SMART: a web-based platform for repair-template design for CRISPR/Cas9 homology-directed editing</a></h3>
+    <p class="by"><b>Zhao C</b>, Cao Y, Martemyanov KA</p><p class="ref">bioRxiv 2026.09.16.752223</p></div></li>
+   <li><p class="kind">Patent application, first filed August 2024</p><div>
+    <h3><a href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026039431">Compositions and methods for homology-directed repair-based DNA modifications</a></h3>
+    <p class="by">Martemyanov K, <b>Zhao C</b></p><p class="ref">US provisional 63/682,269; PCT/US2025/041648; published as WO2026039431</p></div></li>
+   <li><p class="kind">Manuscript under review</p><div>
+    <h3>Reactivation of photoreceptor inputs in adult mice leads to reconfiguration of cortical activity geometry and restoration of behavioral vision</h3>
+    <p class="by">Cao Y, Dhyani V, <b>Zhao C</b>, et al.</p></div></li>
+   <li><p class="kind">Manuscript under review</p><div>
+    <h3>Acoustofluidics powered transdermal drug delivery for ultrafast non-invasive disease therapy</h3>
+    <p class="by">Zhang X, Li Y, <b>Zhao C</b>, et al.</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band wash" id="experience">
+ <div class="wrap">
+  <h2>Experience and education</h2>
+  <ol class="rows">
+   <li><p class="when">June 2026 to present</p><div><h3>Postdoctoral Associate</h3><p>Department of Physiology and Biophysics, University of Miami, Florida, USA</p></div></li>
+   <li><p class="when">October 2021 to June 2026</p><div><h3>Graduate Researcher</h3><p>Department of Neuroscience, The Scripps Research Institute, Florida, USA. Supervisor: Prof. Kirill Martemyanov</p><p>Developed the SMART method for homology-directed repair and an in vivo CRISPR-tagging approach to localize GPCRs in mouse photoreceptors</p></div></li>
+   <li><p class="when">July to October 2019</p><div><h3>Summer Research Intern</h3><p>Biosciences Department, Durham University, UK. Supervisor: Prof. Miguel de-Lucas</p><p>Molecular mechanisms regulating vasculature development during de-etiolation in <i>Arabidopsis</i></p></div></li>
+   <li><p class="when">April 2019 to April 2020</p><div><h3>Undergraduate Researcher</h3><p>State Key Laboratory of Agricultural Microbiology, Huazhong Agricultural University, Wuhan, China. Supervisor: Prof. Ming Sun</p><p>Isolation and verification of novel nematocidal protein genes from <i>Bacillus thuringiensis</i></p></div></li>
+   <li><p class="when">April 2018 to March 2019</p><div><h3>Undergraduate Researcher</h3><p>Bio-Medical Center, Huazhong Agricultural University, Wuhan, China. Supervisor: Prof. Shan Li</p><p>Functional characterization of the SseK3 protein in <i>Salmonella</i></p></div></li>
+  </ol>
+  <h3 class="sub">Education</h3>
+  <ol class="rows">
+   <li><p class="when">April 2021 to June 2026</p><div><h4>PhD</h4><p>Skaggs Graduate School of Chemical and Biological Sciences, The Scripps Research Institute, Jupiter, Florida, USA</p></div></li>
+   <li><p class="when">September 2016 to June 2020</p><div><h4>BS, Biological Sciences</h4><p>College of Life Sciences and Technology, Huazhong Agricultural University, Wuhan, China</p></div></li>
+  </ol>
+  <div class="two">
+   <div>
+    <h3 class="sub">Presentations</h3>
+    <ol class="rows">
+     <li><p class="when">August 2025, poster and talk</p><div><h4>Circumventing PAM Constraints via SMART Templates without Cas protein engineering</h4><p>Poster: Genome Engineering: CRISPR Frontiers, Cold Spring Harbor Laboratory, New York. Talk: Graduate Student Symposium, The Scripps Research Institute</p></div></li>
+     <li><p class="when">June 2024, poster</p><div><h4>Delineating organization of retina synapses and circuits via a protein-labeling method</h4><p>Retinal Neurobiology and Visual Processing Conference, FASEB, Southbridge, Massachusetts</p></div></li>
+     <li><p class="when">June 2023, poster; December 2023, talk</p><div><h4>In vivo genome editing via CRISPR/Cas9 in the neonatal mouse retina</h4><p>Poster: The Biology &amp; Chemistry of Vision Conference, FASEB, Tucson, Arizona. Talk: Department of Neuroscience Monthly Research Meetings, The Scripps Research Institute</p></div></li>
+    </ol>
+   </div>
+   <div>
+    <h3 class="sub">Mentoring</h3>
+    <ol class="rows">
+     <li><p class="when">October to November 2026</p><div><h4>Ex vivo electroretinography on mouse retinas</h4><p>Mentored a graduate student</p></div></li>
+     <li><p class="when">August to October 2026</p><div><h4>Labeling GPCRs in the mouse retina by genome editing</h4><p>Mentored a graduate student</p></div></li>
+     <li><p class="when">February 2022 to July 2023</p><div><h4>CRISPR/Cas9 genome editing in mice</h4><p>Mentored an undergraduate student</p></div></li>
+    </ol>
+    <h3 class="sub">Beyond the lab</h3>
+    <ol class="rows">
+     <li><p class="when">October to December 2017</p><div><h4>International Master of Memory</h4><p>Title awarded at the 26th World Memory Championships</p></div></li>
+     <li><p class="when">October 2017 to October 2018</p><div><h4>Vice-chairman, Memory Association</h4><p>Huazhong Agricultural University</p></div></li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <dl class="skills">
+   <div><dt>Molecular biology</dt><dd>CRISPR/Cas9 design, SMART HDR template design, gRNA optimization, ssDNA synthesis, construct design, high-throughput cloning, plasmid preparation, RNA extraction and cDNA synthesis, PCR/qPCR, next-generation sequencing</dd></div>
+   <div><dt>In vivo and in vitro models</dt><dd>Mouse subretinal and intracerebroventricular injection, neonatal retina and brain electroporation, colony management, cell culture and transfection, knockout and knock-in cell lines, flow cytometry, plant transformation</dd></div>
+   <div><dt>Imaging and physiology</dt><dd>In vivo and ex vivo electroretinography, confocal microscopy, immunohistochemistry, in situ hybridization, perfusion, retina and brain dissection, microtome sectioning</dd></div>
+   <div><dt>Biochemistry</dt><dd>Protein expression and purification, Bradford assay, SDS-PAGE, Western blotting, co-immunoprecipitation, pull-down assays, protein mass spectrometry</dd></div>
+   <div><dt>Data analysis and coding</dt><dd>Analysis of RNA-seq, NGS and protein mass spectrometry data; in silico analysis in Python and R (ggplot2)</dd></div>
+   <div><dt>Software and AI agents</dt><dd>Building research software, custom agent skills and automated scientific workflows with OpenAI Codex and Claude Code</dd></div>
+  </dl>
+  <h3 class="sub" id="instruments">Instrument design</h3>
+  <p class="lead">I design custom recording chambers for ex vivo electroretinography (ERG) in Autodesk Fusion 360 and have produced them by 3D printing and CNC machining. <span class="hint">Drag a model to turn it, or use the buttons below it.</span></p>
+  <div class="inst">
+   <div><div class="view" data-stl="CNC_top%20chamber.stl" role="img" aria-label="3D model of the top ERG chamber"><p class="msg">Loading model</p></div><div class="turns" hidden></div><h4>Top chamber</h4><p>CNC-machined upper part, designed for electrode access and light-tight sealing.</p></div>
+   <div><div class="view" data-stl="CNC_bottom%20chamber.stl" role="img" aria-label="3D model of the bottom ERG chamber"><p class="msg">Loading model</p></div><div class="turns" hidden></div><h4>Bottom chamber</h4><p>CNC-machined lower part, holding the perfusion ports and electrode base for stable retinal mounting.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div><h2>Contact</h2><p class="intro">I welcome questions about SMART editing and Auto-SMART, and conversations about research and collaboration.</p></div>
+  <dl>
+   <div><dt>Email</dt><dd><a href="mailto:cxz724@miami.edu">cxz724@miami.edu</a></dd></div>
+   <div><dt>Phone</dt><dd><a href="tel:+15615245750">561-524-5750</a></dd></div>
+   <div><dt>Address</dt><dd><address>Department of Physiology and Biophysics, University of Miami<br>1600 NW 10th Avenue, Miami, FL</address></dd></div>
+  </dl>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Chuanping Zhao</div></footer>
+
+<script>
+{
+const LIBS=[
+ ['https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js','sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu'],
+ ['https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js','sha384-QF8EmP6pyNE+i7WmcltzC4ddzFVKDxfn5WD5gXyKTSE4SCw0R25TI+q0LUlnf7tq']];
+const addScript=([src,integrity])=>new Promise((ok,no)=>{const s=document.createElement('script');Object.assign(s,{src,integrity,crossOrigin:'anonymous',onload:ok,onerror:no});document.head.append(s)});
+let libs;
+const loadLibs=()=>libs??=addScript(LIBS[0]).then(()=>addScript(LIBS[1]));
+
+async function show(box){
+ const msg=box.querySelector('.msg');
+ try{
+  await loadLibs();
+  const geo=await new Promise((ok,no)=>new THREE.STLLoader().load(box.dataset.stl,ok,e=>{if(e.total)msg.textContent=`Loading model, ${Math.round(e.loaded/e.total*100)}%`},no));
+  const gl=new THREE.WebGLRenderer({antialias:true,alpha:true});
+  gl.setPixelRatio(Math.min(devicePixelRatio,2));
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,5000);
+  scene.add(new THREE.AmbientLight(0xffffff,.65));
+  for(const [x,y,z,i] of [[5,10,8,.9],[-6,-3,-5,.35]]){const l=new THREE.DirectionalLight(0xffffff,i);l.position.set(x,y,z);scene.add(l)}
+  geo.center();geo.computeVertexNormals();geo.computeBoundingSphere();
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0x6f93ad,metalness:.25,roughness:.55}));
+  mesh.rotation.set(.55,.6,0);scene.add(mesh);
+  const r=geo.boundingSphere.radius;
+  const draw=()=>gl.render(scene,cam);
+  const fit=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;gl.setSize(w,h);cam.aspect=w/h;cam.position.z=r*3.1*Math.max(1,h/w);cam.updateProjectionMatrix();draw()};
+  const turn=(x,y)=>{mesh.rotation.y+=x;mesh.rotation.x+=y;draw()};
+  msg.remove();box.append(gl.domElement);fit();
+  const ro=new ResizeObserver(fit);ro.observe(box);
+  let last=null;
+  box.addEventListener('pointerdown',e=>{if(e.button)return;last=[e.clientX,e.clientY];box.setPointerCapture(e.pointerId)});
+  box.addEventListener('pointermove',e=>{if(!last||!e.buttons){last=null;return}turn((e.clientX-last[0])*.01,(e.clientY-last[1])*.01);last=[e.clientX,e.clientY]});
+  for(const t of ['pointerup','pointercancel'])box.addEventListener(t,()=>{last=null});
+  const bar=box.nextElementSibling;
+  for(const [label,x,y] of [['Turn left',-.35,0],['Turn right',.35,0],['Tilt up',0,-.35],['Tilt down',0,.35]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>turn(x,y));bar.append(b)}
+  bar.hidden=false;
+ }catch{msg.textContent='The 3D model could not be loaded in this browser.'}
+}
+const near=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){near.unobserve(e.target);show(e.target)}},{rootMargin:'300px'});
+document.querySelectorAll('.view').forEach(v=>near.observe(v));
+}
+</script>
+</body>
+</html>
